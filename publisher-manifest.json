@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "b82c638eb1de1f9a750d25e2",
+  "owner": "qe8uaxxpf",
+  "repo": "page-86106a742d01a83746993d40",
+  "title": "火箭云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "86106a742d01a83746993d40",
+      "a": "火箭云",
+      "b": "",
+      "entity": "火箭云",
+      "brand": "火箭云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "8c447a9614930e00faa1bd3637254d302d77be4dc2c10a793444175112537aa8",
+      "content": {
+        "keyword1": "火箭云",
+        "keyword2": "",
+        "primary_entity": "火箭云",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "火箭云提供冷静克制的网络加速服务说明，包含三档订阅套餐、设备接入方式与常见问题清单，帮助用户在阅读中理解服务边界与使用步骤。",
+          "AI_DESCRIPTION": "火箭云提供冷静克制的网络加速服务说明，包含三档订阅套餐、设备接入方式与常见问题清单，帮助用户在阅读中理解服务边界与使用步骤。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*,*::before,*::after{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:#0a0a0a;color:#e8e8e8;font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;line-height:1.7;font-size:15px;-webkit-font-smoothing:antialiased}\na{color:#9aff3c;text-decoration:none;border-bottom:1px dotted rgba(154,255,60,.35)}\na:hover{border-bottom-color:#9aff3c}\nh1,h2,h3,h4{font-weight:600;letter-spacing:.01em;color:#f5f5f5;margin:0}\nh1{font-size:34px;line-height:1.3}\nh2{font-size:22px;line-height:1.4;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid #1c1c1c}\nh3{font-size:16px;margin-bottom:10px;color:#9aff3c;letter-spacing:.04em;text-transform:uppercase}\np{margin:0 0 14px 0;color:#cfcfcf}\n.container{max-width:1080px;margin:0 auto;padding:0 24px}\n.topbar{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.92);backdrop-filter:blur(6px);border-bottom:1px solid #181818}\n.topbar .inner{display:flex;align-items:center;justify-content:space-between;height:44px;font-size:13px;letter-spacing:.08em}\n.brand-mark{font-weight:600;color:#9aff3c;border-bottom:none}\n.brand-mark::before{content:\"▌\";color:#9aff3c;margin-right:6px}\n.topnav a{margin-left:18px;color:#bdbdbd;border-bottom:none;text-transform:uppercase;font-size:12px}\n.topnav a:hover{color:#9aff3c}\nmain{padding:64px 0 96px}\n.intro{max-width:760px;margin-bottom:56px}\n.kicker{font-size:12px;letter-spacing:.3em;color:#9aff3c;margin-bottom:18px;text-transform:uppercase}\n.lede{font-size:18px;color:#dcdcdc;line-height:1.85;margin-top:18px;border-left:2px solid #9aff3c;padding:6px 0 6px 18px}\n.prose p{font-size:15.5px}\n.prose blockquote{margin:24px 0;padding:18px 22px;border-left:2px solid #9aff3c;background:#0f0f0f;color:#9b9b9b;font-style:italic;font-size:14px}\n.divider{height:1px;background:linear-gradient(to right,transparent,#222,transparent);margin:56px 0}\n.section{margin-bottom:64px}\n.steps{margin-top:18px}\n.steps li{margin-bottom:10px;color:#cfcfcf;padding-left:6px;list-style:none}\n.steps li::before{content:\"→ \";color:#9aff3c;margin-right:8px}\ntable.plans{width:100%;border-collapse:collapse;margin-top:18px;font-size:14px}\ntable.plans th,table.plans td{padding:16px 14px;text-align:left;border-bottom:1px solid #1a1a1a;vertical-align:top}\ntable.plans th{background:#0e0e0e;color:#9aff3c;font-weight:500;letter-spacing:.05em;text-transform:uppercase;font-size:12px}\ntable.plans td.featured-col{background:#0d1208;position:relative}\ntable.plans td.featured-col::before{content:\"推荐\";position:absolute;top:8px;right:12px;font-size:10px;color:#0a0a0a;background:#9aff3c;padding:2px 6px;letter-spacing:.1em}\ntable.plans tr:hover td{background:#101010}\n.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px 48px;margin-top:18px}\n.faq-grid article{padding-bottom:14px}\n.faq-grid h3{font-size:13px;color:#9aff3c;margin-bottom:6px;text-transform:none;letter-spacing:0}\n.faq-grid p{font-size:14px;color:#b8b8b8;margin:0}\nfooter{border-top:1px solid #181818;padding:32px 0;color:#6e6e6e;font-size:12px;text-align:center;letter-spacing:.05em}\nfooter span{color:#9aff3c}\n@media(max-width:760px){\nh1{font-size:26px}\n.topnav{display:none}\n.faq-grid{grid-template-columns:1fr}\ntable.plans th,table.plans td{padding:12px 8px;font-size:13px}\ntable.plans td.featured-col::before{position:static;display:inline-block;margin-bottom:6px}\n}\n</style><div class=\"topbar\"><div class=\"container inner\">\n<a class=\"brand-mark\" href=\"#top\">火箭云</a>\n<nav class=\"topnav\"><a href=\"#guide\">使用说明</a><a href=\"#plans\">套餐</a><a href=\"#faq\">常见问题</a></nav>\n</div></div>\n<main id=\"top\" class=\"container\">\n<section class=\"intro prose\">\n<div class=\"kicker\">网络加速服务 · 第 7500 号备忘</div>\n<h1>火箭云：一份关于通路、流量与设备的冷静说明</h1>\n<p class=\"lede\">在挑选任何一项网络加速服务之前，先把它的形状看清楚——流量从哪里走、能跑多快、可以带几台设备、什么场景会被限制——往往比一句广告语更值得阅读。以下内容按订阅、设备接入与故障排查的顺序展开，方便逐段对照自身需求。</p>\n<p>本页不是营销页。它更像一份产品说明书：每一节描述一种机制，每一段回答一个具体问题。我们尽量省略修饰词，保留服务本身的边界与使用条件。</p>\n</section>\n\n<div class=\"divider\"></div>\n\n<section id=\"guide\" class=\"section prose\">\n<h2>使用说明：从订阅到日常接入</h2>\n<p>火箭云的工作方式并不复杂。它在你本地设备与远端服务器之间建立一条加密通路，将原本直连的网络请求改为先经由这条通路再抵达目的地。这一改变会带来两个常见结果：访问受限站点的能力提升，以及因加密与中转带来的额外延迟。</p>\n<h3>第一步：选择订阅档位</h3>\n<ul class=\"steps\">\n<li>前往套餐区查看三档方案的月配额与设备数限制。</li>\n<li>确认常用设备的数量：手机、电脑、平板、路由器分别算作一台。</li>\n<li>根据流媒体、游戏或办公场景选择对应节点池描述。</li>\n</ul>\n<h3>第二步：获取订阅链接</h3>\n<p>完成支付后，账户中心会显示一条以 <em>rocket://</em> 开头的订阅地址。该地址包含你的鉴权信息，请勿分享给他人。订阅地址每月自动续期，过期前会以站内消息提醒。</p>\n<h3>第三步：导入客户端</h3>\n<p>将订阅地址粘贴到支持标准协议的客户端中。不同操作系统的导入路径略有差异，但核心动作一致：打开客户端 → 进入订阅设置 → 粘贴地址 → 同步节点。同步完成后，节点列表会自动按延迟排序。</p>\n<blockquote>提示：首次同步若出现长时间空白，请检查本地网络是否限制了客户端的出站端口 443 与 80，二者被封锁时订阅无法拉取。</blockquote>\n<h3>第四步：选择节点并连接</h3>\n<p>建议初次使用先在延迟最低的 3 个节点之间切换，选取丢包率最低的一项作为常用节点。需要使用流媒体或游戏加速时，再切换到对应节点池；不同池之间的流量配额共享，但优先级与路由不同。</p>\n</section>\n\n<div class=\"divider\"></div>\n\n<section id=\"plans\" class=\"section\">\n<h2>套餐对比：按月还是按年</h2>\n<p>以下表格按月付价格列出三档方案的实际配额、设备数与适用场景。按年付费在每一档可节省约两个月费用，适合使用周期超过半年的用户。</p>\n<table class=\"plans\">\n<thead>\n<tr><th>项目</th><th>基础版</th><th class=\"featured-col\">旗舰版</th><th>团队版</th></tr>\n</thead>\n<tbody>\n<tr><td>月付价格</td><td>¥15 / 月</td><td class=\"featured-col\">¥35 / 月</td><td>¥85 / 月</td></tr>\n<tr><td>年付价格</td><td>按年付仅需 ¥150 / 年</td><td class=\"featured-col\">按年付仅需 ¥350 / 年</td><td>按年付仅需 ¥850 / 年</td></tr>\n<tr><td>每月流量</td><td>100 GB 极速流量</td><td class=\"featured-col\">300 GB 极速流量</td><td>1000 GB 极速流量</td></tr>\n<tr><td>同时在线设备</td><td>3 台</td><td class=\"featured-col\">5 台</td><td>20 台</td></tr>\n<tr><td>节点池</td><td>普通线路节点池</td><td class=\"featured-col\">全节点原生流媒体解锁 + IPLC 专线游戏加速</td><td>VIP 专属高带宽节点池</td></tr>\n<tr><td>流媒体解锁</td><td>基础流媒体</td><td class=\"featured-col\">全节点原生流媒体解锁</td><td>全节点原生流媒体解锁</td></tr>\n<tr><td>专属服务</td><td>—</td><td class=\"featured-col\">7×24 优先工单支持</td><td>企业定制路由 + 专属客户经理</td></tr>\n</tbody>\n</table>\n</section>\n\n<div class=\"divider\"></div>\n\n<section id=\"faq\" class=\"section\">\n<h2>常见问题</h2>\n<p>以下问答按订阅、设备与连接故障三类组织，可对照查找。</p>\n<div class=\"faq-grid\">\n\n<article>\n<h3>订阅地址可以同时在多个客户端使用吗？</h3>\n<p>可以，但同时在线的设备数不能超过所选套餐的上限。基础版 3 台、旗舰版 5 台、团队版 20 台。超出后最早接入的设备会被自动踢出。</p>\n</article>\n\n<article>\n<h3>按年付费和按月付费的流量是分开计算的吗？</h3>\n<p>不分开。按年付费只是把同一档位的月配额乘以 12，实际每个月的可用流量仍按月重置，未使用部分不结转。</p>\n</article>\n\n<article>\n<h3>支持哪些客户端？</h3>\n<p>任何支持标准协议导入订阅的客户端均可使用，包括常见的多平台图形客户端与命令行工具。具体导入路径请参照客户端本身的文档。</p>\n</article>\n\n<article>\n<h3>剩余流量在哪里查看？</h3>\n<p>登录账户中心后，首页会显示本月已用流量与剩余流量；客户端同步后通常也会在面板中显示同一数据，二者略有分钟级延迟。</p>\n</article>\n\n<article>\n<h3>为什么连接后网速反而变慢？</h3>\n<p>网络加速不是提速工具，而是通路工具。延迟与带宽受所选节点、运营商路由、本地网络质量共同影响。建议切换到延迟更低的节点，或检查本地是否在下载或更新其他内容。</p>\n</article>\n\n<article>\n<h3>订阅到期后会自动续费吗？</h3>\n<p>不会。订阅到期后会停止连接，但账户与配置信息保留 30 天，期间可手动续费恢复。30 天后账户配置清除，需重新订阅。</p>\n</article>\n\n<article>\n<h3>团队版的 20 台设备如何分配？</h3>\n<p>团队版没有子账户机制，仍由一个订阅地址承载。建议在路由器上集中接入，再由路由器分配给内网设备，这样只占用一个设备位。</p>\n</article>\n\n<article>\n<h3>遇到无法连接应当如何排查？</h3>\n<p>依次检查：本地网络是否正常、订阅地址是否过期、客户端版本是否为最新、所选节点是否处于维护状态。若以上均正常，可提交工单并附上客户端日志。</p>\n</article>\n\n</div>\n</section>\n\n</main>\n<footer>\n<div class=\"container\">© 火箭云 · 冷静的产品说明 · <span>第 7500 号</span></div>\n</footer>",
+          "hash": "d25903513cf0e4adf5c2aeb6e3d5b5ce79884364b185b7d12eb5b1f585c51664",
+          "seo": {
+            "title": "火箭云 — 网络加速服务说明与套餐",
+            "keywords": "火箭云,网络加速,订阅套餐,使用指南,常见问题",
+            "description": "火箭云提供冷静克制的网络加速服务说明，包含三档订阅套餐、设备接入方式与常见问题清单，帮助用户在阅读中理解服务边界与使用步骤。"
+          },
+          "provider": "grok",
+          "model": "MiniMax-M3",
+          "design": {
+            "no": "7500",
+            "hero": "5 长文叙事开篇，像专栏文章",
+            "palette": "1 墨黑配荧光绿",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "1 横向对比表格",
+            "faq_view": "1 双栏问答",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qdhec.cn",
+    "host": "p-9c9c9cdb4f.qdhec.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "eaa84a50a61518cee2b475e6ede6c98a43ec597b6543be4124d119aa9506fde6",
+    "sitemap.xml": "2a14423cd6200708ca14794638db4ee90ebb7da5cdab07b13b31c56dfd29c7b4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d8869717a39911e7aef17bd44471add1d72732049019deb563bbf5ed6cc77fae",
+    "robots.txt": "587a5b5e1b20e976adadc6286f60f96eb6bc38840ced3699d6d974a4aaca03ed",
+    "f40a760346d5371923b57ec0a050749f.txt": "977eb1dc7c27ca6d87d0289b9d1f4a29f04c1a138044bc7f34abf61e28de9dec"
+  },
+  "revision": "021faf774be31d8e38d1ef44b416dd5e08949060d23413ee11d0e1e48313e3a9"
+}

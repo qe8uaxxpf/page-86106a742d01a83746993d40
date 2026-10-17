@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-9c9c9cdb4f.qdhec.cn/sitemap.xml
